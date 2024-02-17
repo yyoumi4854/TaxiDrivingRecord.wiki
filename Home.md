@@ -1,16 +1,17 @@
-# 2024.02.16
+# 작업
+## 2024.02.16
 * 홈화면 스타일 구현
-# 2024.02.17
+## 2024.02.17
 * 기본세팅
 * react navigation 설정
 * 하단 네이게이션 구현
 * 상태바 높이 조절
 ```js
-<View
-	style={{
-		paddingTop: Platform.OS === "ios" ? 0 : StatusBar.currentHeight,
-	}}
->
-	<StatusBar />
-</View>
+      <View
+        style={{
+          paddingTop: Platform.OS === "ios" ? 0 : StatusBar.currentHeight,
+        }}
+      >
+        <StatusBar />
+      </View>
 ```
