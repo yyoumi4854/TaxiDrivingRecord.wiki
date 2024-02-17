@@ -7,10 +7,10 @@
 * 상태바 높이 조절
 ```js
 <View
-        style={{
-          paddingTop: Platform.OS === "ios" ? 0 : StatusBar.currentHeight,
-        }}
-      >
-        <StatusBar />
-      </View>
+	style={{
+		paddingTop: Platform.OS === "ios" ? 0 : StatusBar.currentHeight,
+	}}
+>
+	<StatusBar />
+</View>
 ```
