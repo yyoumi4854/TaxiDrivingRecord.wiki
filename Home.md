@@ -15,3 +15,5 @@
         <StatusBar />
       </View>
 ```
+## 2024.02.18
+* navigation/stack추가 -> +클릭시 택시운행기록장 나오게 하기
