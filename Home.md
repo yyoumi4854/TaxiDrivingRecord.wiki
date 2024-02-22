@@ -17,3 +17,10 @@
 ```
 ## 2024.02.18
 * navigation/stack추가 -> +클릭시 택시운행기록장 나오게 하기
+
+## 2024.02.20
+* RecordScreen 화면 구현
+* RecordScreen 헤더 뒤로가기
+
+## 2024.02.22
+* RecordScreen useReducer, useEffect로 입력 구현
