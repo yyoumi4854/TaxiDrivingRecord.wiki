@@ -24,3 +24,8 @@
 
 ## 2024.02.22
 * RecordScreen useReducer, useEffect로 입력 구현
+React Native에서는 HTML의 input 요소와 달리 onChange 이벤트에 e.target이 존재하지 않습니다. 대신 onChangeText 이벤트를 사용하여 TextInput의 값이 변경될 때마다 새로운 값을 전달합니다.
+따라서 위의 코드를 수정하여 TextInput 요소의 onChangeText 이벤트를 사용해야 합니다. 아래는 수정된 코드입니다.
+```
+onChangeText={(text) => onChange("card", isNum(text))}
+```
