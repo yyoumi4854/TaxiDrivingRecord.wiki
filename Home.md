@@ -31,3 +31,8 @@
 ```js
 onChangeText={(text) => onChange("card", isNum(text))}
 ```
+
+## 2024.02.23
+* react-native-calendars설치
+* Calendar 커스텀
+* [react-native-calendars 커스텀 참고 자료](https://code-masterjung.tistory.com/127)
