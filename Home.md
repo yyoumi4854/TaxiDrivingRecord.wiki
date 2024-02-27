@@ -44,7 +44,7 @@ onChangeText={(text) => onChange("card", isNum(text))}
 ## 2024.02.26
 - +버튼 클릭시 현재 날짜 등록
 - 달력 모달 클릭시 입력화면에 날짜 등록
-- (react navigation에서 파라미터 넘겨는 방법)[https://lucky516.tistory.com/283]
+- [react navigation에서 파라미터 넘겨는 방법](https://lucky516.tistory.com/283)
 ```js
 // 파라미터 넘겨주기
 import { useNavigation } from "@react-navigation/native";
