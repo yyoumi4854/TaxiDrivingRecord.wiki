@@ -43,3 +43,4 @@ onChangeText={(text) => onChange("card", isNum(text))}
 
 ## 2024.02.26
 - +버튼 클릭시 현재 날짜 등록
+- 달력 모달 클릭시 입력화면에 날짜 등록
