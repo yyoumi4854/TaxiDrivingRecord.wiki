@@ -36,3 +36,10 @@ onChangeText={(text) => onChange("card", isNum(text))}
 * react-native-calendars설치
 * Calendar 커스텀
 * [react-native-calendars 커스텀 참고 자료](https://code-masterjung.tistory.com/127)
+
+## 2024.02.24
+- RecordScreen의 입력부분, 입력표시부분 컴포넌트로 분리
+- 캘린더 모달화면 구현
+
+## 2024.02.26
+- +버튼 클릭시 현재 날짜 등록
